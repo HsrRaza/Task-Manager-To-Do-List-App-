@@ -1,12 +1,32 @@
-# React + Vite
+# 📝 Todo List App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive **Todo List** built with **React**.  
+This app allows you to add, edit, delete, and mark tasks as completed ✅.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- ➕ **Add Todos** – Quickly add new tasks.  
+- ✏️ **Edit Todos** – Update existing tasks.  
+- ✅ **Mark as Completed** – Toggle tasks as done or undone.  
+- ❌ **Delete Todos** – Remove unwanted tasks.  
+- ⌨️ **Keyboard Support** – Press `Enter` to add todos.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🖥️ Demo
+🔗 **Live Link:** [Todo List App](https://task-manager-to-do-list-app.vercel.app/)  
+
+
+
+---
+
+## 🛠️ Technologies Used
+
+- ⚛️ React (useState hooks)
+
+- 🎨 CSS (basic styling, add your own)
+
+- 💡 JavaScript (ES6+)
+
+- 📌 Future Improvements

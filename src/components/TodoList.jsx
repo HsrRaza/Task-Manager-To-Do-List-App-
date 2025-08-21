@@ -82,30 +82,30 @@ export default function TodoList() {
 
       <ul>
         {todolist.map(t => (
-           <li key={t.id}>
-          <input type="checkbox" checked={t.completed} onChange={() => toggleCompleted(t.id)} />
+          <li key={t.id}>
+            <input type="checkbox" checked={t.completed} onChange={() => toggleCompleted(t.id)} />
 
-          {/* editing */}
+            {/* editing */}
 
-          {editingId === t.id ? (
-          <>
-            <input type="text"
-              value={editingText}
-              onChange={(e) => setEditingText(e.target.value)} />
+            {editingId === t.id ? (
+              <>
+                <input type="text"
+                  value={editingText}
+                  onChange={(e) => setEditingText(e.target.value)} />
 
-            <button onClick={() => saveEdit(t.id)}>Save</button>
-            <button onClick={() => setEditingId(null)}>Cancel</button>
-          </>
+                <button onClick={() => saveEdit(t.id)}>Save</button>
+                <button onClick={() => setEditingId(null)}>Cancel</button>
+              </>
 
-          ) : (
-          <>
+            ) : (
+              <>
 
-            <span className={t.completed ? 'strike' : ''}>{t.text}</span>
-            <button onClick={()=> startEditing(t.id, t.text)}>Edit</button>
-          </>
-          )}
+                <span className={t.completed ? 'strike' : ''}>{t.text}</span>
+                <button onClick={() => startEditing(t.id, t.text)}>Edit</button>
+              </>
+            )}
             <button onClick={() => deleteTodo(t.id)}>Delete</button>
-        </li>))}
+          </li>))}
 
       </ul>
 
